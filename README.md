@@ -35,7 +35,10 @@ KBDfans の Agar Mini ケースに入る 40 キーのキーボード「Pagaro」
 | ファイル | 使うとき |
 |---|---|
 | `plate_1.5mm_sw14.0.step`、`plate_outline_sw14.0.dxf` | 板金などで注文するとき（スイッチの穴 14.0 mm） |
-| `plate_1.5mm_sw14.1.step`、`.stl`、`plate_outline_sw14.1.dxf` | 3D 印刷するとき（スイッチの穴 14.1 mm） |
+| `plate_1.5mm_sw14.1_left`、`_center`、`_right`（STEP と STL） | 3D 印刷するとき（スイッチの穴 14.1 mm）。左、中央の下、右の 3 つに分けてあります。作者はこれを印刷しています |
+| `plate_1.5mm_sw14.1.step`、`.stl`、`plate_outline_sw14.1.dxf` | 上と同じプレートを、分けずに 1 枚にしたもの（247.65 × 76.2 mm） |
+
+3 分割のプレートは、1 枚のプレートを 0.1 mm の隙間で切り分けたものです。
 
 ### `foam/`：フォーム（遊舎工房のレーザーカット用）
 
