@@ -24,7 +24,7 @@ KBDfans の Agar Mini ケースに入る 40 キーのキーボード「Pagaro」
 |---|---|---|
 | `trackball_case_v4` | 1 | トラックボールケース。センサーと LED 基板を収め、M2 × 4 mm のネジ 3 本で Main 基板に留めます |
 | `amoled_mount_v2` | 1 | ディスプレイのエンクロージャー。AMOLED パネルを両面テープで貼り、M2 × 8 mm のネジ 4 本で MCU 基板と一緒に留めます |
-| `amoled_button` | 2 | エンクロージャーの上から、MCU 基板の BOOT と RESET を押すボタン。エンクロージャーの穴に入れるだけです |
+| `amoled_button_v2` | 2 | エンクロージャーの上から、MCU 基板の BOOT と RESET を押すボタン。エンクロージャーの穴に入れるだけです |
 | `knob_a_dome` | 2 | エンコーダのノブ |
 | `spacer_2.5mm` | 4 | Main 基板と MCU 基板の間（H1〜H4） |
 
